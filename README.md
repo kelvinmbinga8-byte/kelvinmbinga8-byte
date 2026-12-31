@@ -1,16 +1,31 @@
-## Hi there 👋
+# Hi, I'm Kelvin Mbinga 👋
 
-<!--
-**kelvinmbinga8-byte/kelvinmbinga8-byte** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Aspiring Full-Stack Developer**
 
-Here are some ideas to get you started:
+I'm learning software development and building practical projects to strengthen my programming skills.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About Me
+
+- 🌱 Currently learning full-stack development
+- 💻 Interested in web development and programming
+- 🌐 Also interested in network engineering and cybersecurity
+- 🚀 Working toward building complete web applications
+
+## Technologies
+
+- **Programming:** C, Python, JavaScript, SQL
+- **Web:** HTML, CSS
+
+## Featured Projects
+
+Portfolio projects coming soon.
+
+## Goals
+
+- Build complete web applications
+- Strengthen my programming fundamentals
+- Grow as a professional developer
+
+## Connect
+
+[GitHub profile](https://github.com/kelvinmbinga8-byte)
